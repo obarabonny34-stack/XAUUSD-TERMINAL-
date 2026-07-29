@@ -1,0 +1,6 @@
+{
+  "name": "XAUUSD Scalper Terminal",
+  "description": "Real-time Gold/USD scalping terminal with technical indicators, clickable signal timeline, position size calculator, auto-refresh, sound alerts, performance history, and CSV export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
